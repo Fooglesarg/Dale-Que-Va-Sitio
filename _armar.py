@@ -1,5 +1,5 @@
 """
-Arma las páginas del sitio de Dale Que Va con el mismo encabezado y pie.
+Arma las páginas del sitio de Lokibera con el mismo encabezado y pie.
 Uso: python3 _armar.py   (GitHub Pages no publica archivos que empiezan con «_»)
 
 Las tarjetas de juegos salen de _juegos.html (generado desde el catálogo de la app).
@@ -20,7 +20,7 @@ def version(archivo):
 def pagina(ruta, titulo, descripcion, cuerpo, scripts="", carga=False):
     canonica = URL + "/" + (ruta + "/" if ruta else "")
     pantalla_carga = """  <div class="carga" aria-hidden="true">
-    <div class="carga-nombre"><span>D</span><span>A</span><span>L</span><span>E</span><br><span>Q</span><span>U</span><span>E</span> <span>V</span><span>A</span></div>
+    <div class="carga-nombre"><span>L</span><span>O</span><span>K</span><span>I</span><br><span>B</span><span>E</span><span>R</span><span>A</span></div>
     <div class="carga-pie"><span>Juegos de previa · +18</span><span class="carga-numero">000</span></div>
   </div>
 """ if carga else ""
@@ -54,7 +54,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, scripts="", carga=False):
         <span class="volver-flecha" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         <span class="volver-texto">ByFoogles</span>
       </a>
-      <a class="marca" href="/"><img src="/img/dalequeva.webp" alt="" width="32" height="32">Dale Que Va</a>
+      <a class="marca" href="/"><img src="/img/dalequeva.webp" alt="" width="32" height="32">Lokibera</a>
     </div>
     <nav>
       <a href="/#juegos"><i></i>Juegos</a>
@@ -70,11 +70,11 @@ def pagina(ruta, titulo, descripcion, cuerpo, scripts="", carga=False):
 {cuerpo}
   </main>
   <footer>
-    <div class="pie-gigante" aria-hidden="true">DALE QUE VA</div>
+    <div class="pie-gigante" aria-hidden="true">LOKIBERA</div>
     <div class="pie-fila">
       <div>
         <p><span class="chip18">+18</span>&nbsp; Solo para mayores de 18. Tomá con responsabilidad: nadie está obligado a tomar ni a cumplir una consigna.</p>
-        <p style="margin-top:8px">© <span data-anio></span> Dale Que Va · una app de <a href="https://byfoogles.app">ByFoogles</a></p>
+        <p style="margin-top:8px">© <span data-anio></span> Lokibera · una app de <a href="https://byfoogles.app">ByFoogles</a></p>
       </div>
       <nav>
         <a href="/terminos/">Términos y avisos</a>
@@ -100,7 +100,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, scripts="", carga=False):
 with open(os.path.join(RAIZ, "_juegos.html"), encoding="utf-8") as f:
     TARJETAS = f.read()
 
-pagina("", "Dale Que Va · Juegos de previa para el celu",
+pagina("", "Lokibera · Juegos de previa para el celu",
        "24 juegos de previa en una app para Android: Verdad o Reto, Yo Nunca, El Juego del Rey, Ruleta Rusa y más. Sin internet, un solo celu que pasa de mano en mano. +18.",
        f"""    <section class="portada">
       <canvas id="aurora" aria-hidden="true"></canvas>
@@ -109,7 +109,7 @@ pagina("", "Dale Que Va · Juegos de previa para el celu",
 
       <div class="portada-contenido">
         <p class="etiqueta">Juegos de previa · Android · <span class="chip18">+18</span></p>
-        <h1 class="logo-neon parpadeo" data-partir="150"><span class="linea">DALE</span><span class="linea">QUE VA</span></h1>
+        <h1 class="logo-neon parpadeo" data-partir="150"><span class="linea">LOKI</span><span class="linea">BERA</span></h1>
         <p class="lema">24 juegos para la previa en un solo celu que pasa de mano en mano. Cargás los nombres una vez y la app se encarga del resto.</p>
         <div class="acciones">
           <a class="boton" data-apk href="#">Descargar para Android <span>↓</span></a>
@@ -139,9 +139,9 @@ pagina("", "Dale Que Va · Juegos de previa para el celu",
       <div class="reparto" aria-hidden="true"><span>Verdad o Reto</span><span>Yo Nunca</span><span>Juego del Rey</span><span>Ruleta Rusa</span></div>
       <div class="escena">
         <h2 class="titulo-gigante" aria-label="La previa"><span class="parte izq">LA</span><span class="parte der">PREVIA</span></h2>
-        <div class="escena-icono"><div class="halo"></div><img src="/img/dalequeva.webp" alt="Ícono de Dale Que Va" width="400" height="400"></div>
+        <div class="escena-icono"><div class="halo"></div><img src="/img/dalequeva.webp" alt="Ícono de Lokibera" width="400" height="400"></div>
         <span class="anio">[+18]</span>
-        <a class="sello" data-apk href="#" aria-label="Descargar Dale Que Va">
+        <a class="sello" data-apk href="#" aria-label="Descargar Lokibera">
           <svg viewBox="0 0 120 120" aria-hidden="true">
             <defs><path id="circulo" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
             <text><textPath href="#circulo">DESCARGAR • GRATIS • ANDROID • +18 •</textPath></text>
@@ -267,9 +267,9 @@ pagina("", "Dale Que Va · Juegos de previa para el celu",
         <div class="gigante-claro" style="margin-top:20px">
           <span data-partir>Instalala</span><small>en</small><span data-partir="200">1 minuto</span>
         </div>
-        <p class="revelar" style="margin-top:28px;max-width:640px;color:rgba(7,6,13,.65)">Dale Que Va se descarga desde acá, no desde Play Store. Android te va a pedir permiso para instalarla: es normal con las apps que se bajan de un sitio.</p>
+        <p class="revelar" style="margin-top:28px;max-width:640px;color:rgba(7,6,13,.65)">Lokibera se descarga desde acá, no desde Play Store. Android te va a pedir permiso para instalarla: es normal con las apps que se bajan de un sitio.</p>
         <div class="pasos">
-          <div class="paso revelar"><h3>Descargala</h3><p>Tocá «Descargar para Android» desde el celu. Se baja el archivo <b>DaleQueVa.apk</b>.</p></div>
+          <div class="paso revelar"><h3>Descargala</h3><p>Tocá «Descargar para Android» desde el celu. Se baja el archivo <b>Lokibera.apk</b>.</p></div>
           <div class="paso revelar"><h3>Abrí el archivo</h3><p>Desde la notificación de descarga o desde la carpeta Descargas.</p></div>
           <div class="paso revelar"><h3>Dale permiso</h3><p>Si Android pregunta, activá «Permitir de esta fuente» para tu navegador y volvé atrás.</p></div>
           <div class="paso revelar"><h3>Jugá</h3><p>Tocá «Instalar», abrila, cargá los nombres de la ronda y elegí un juego.</p></div>
@@ -298,8 +298,8 @@ pagina("", "Dale Que Va · Juegos de previa para el celu",
     </section>""", carga=True)
 
 # ---------------------------------------------------------------- Comprar
-pagina("comprar", "Comprar · Dale Que Va",
-       "Desbloqueá Amiguitas o el pack completo (Amiguitas + Hot) de Dale Que Va con un pago único por Mercado Pago.",
+pagina("comprar", "Comprar · Lokibera",
+       "Desbloqueá Amiguitas o el pack completo (Amiguitas + Hot) de Lokibera con un pago único por Mercado Pago.",
        """    <section class="pagina">
       <div class="envoltura">
         <p class="etiqueta">Comprar</p>
@@ -387,8 +387,8 @@ pagina("comprar", "Comprar · Dale Que Va",
   </script>""")
 
 # ---------------------------------------------------------------- Gracias
-pagina("gracias", "Tu código · Dale Que Va",
-       "Tu código para desbloquear tu compra en Dale Que Va.",
+pagina("gracias", "Tu código · Lokibera",
+       "Tu código para desbloquear tu compra en Lokibera.",
        """    <section class="pagina">
       <div class="envoltura">
         <p class="etiqueta">Tu compra</p>
@@ -400,7 +400,7 @@ pagina("gracias", "Tu código · Dale Que Va",
             <a class="boton hot" id="activar" href="#">Activar en la app</a>
             <button class="boton contorno hot" id="copiar">Copiar código</button>
           </div>
-          <p style="margin-top:16px">«Activar en la app» funciona desde el celu donde tenés Dale Que Va instalada. Si no, copiá el código y pegalo en la app: <b>Ajustes → Ingresar código</b>.</p>
+          <p style="margin-top:16px">«Activar en la app» funciona desde el celu donde tenés Lokibera instalada. Si no, copiá el código y pegalo en la app: <b>Ajustes → Ingresar código</b>.</p>
         </div>
         <p class="mensaje error oculto" id="error"></p>
         <p style="margin-top:24px"><a href="/comprar/">Volver a Comprar</a></p>
@@ -436,16 +436,16 @@ pagina("gracias", "Tu código · Dale Que Va",
   </script>""")
 
 # ---------------------------------------------------------------- Términos
-pagina("terminos", "Términos y avisos · Dale Que Va",
-       "Términos de uso, avisos legales y condiciones de compra de Dale Que Va.",
+pagina("terminos", "Términos y avisos · Lokibera",
+       "Términos de uso, avisos legales y condiciones de compra de Lokibera.",
        """    <section class="pagina">
       <div class="envoltura">
         <p class="etiqueta">Legal</p>
         <h1 data-partir>Términos y avisos</h1>
-        <p>Al descargar, instalar o usar Dale Que Va aceptás estos términos. Son los mismos avisos que muestra la app.</p>
+        <p>Al descargar, instalar o usar Lokibera aceptás estos términos. Son los mismos avisos que muestra la app.</p>
 
         <h2>Solo para mayores de 18</h2>
-        <p>Dale Que Va es un juego para adultos: tiene juegos con alcohol y contenido sexual. Al usar la app confirmás que vos y todas las personas que juegan tienen 18 años o más (o la edad legal para tomar alcohol en tu país, si es mayor).</p>
+        <p>Lokibera es un juego para adultos: tiene juegos con alcohol y contenido sexual. Al usar la app confirmás que vos y todas las personas que juegan tienen 18 años o más (o la edad legal para tomar alcohol en tu país, si es mayor).</p>
 
         <h2>Nadie está obligado a nada</h2>
         <p>Participar es voluntario. Cualquiera puede no jugar, pasar una consigna, negarse a una prenda o a un reto, o dejar de jugar en cualquier momento. Las consecuencias que propone el juego (tomar, prendas, castigos) también son opcionales: nadie puede obligar a otra persona a cumplirlas ni presionarla para que lo haga.</p>
@@ -476,13 +476,13 @@ pagina("terminos", "Términos y avisos · Dale Que Va",
     </section>""")
 
 # ---------------------------------------------------------------- Privacidad
-pagina("privacidad", "Política de privacidad · Dale Que Va",
-       "Qué datos usa Dale Que Va: la app no tiene cuentas ni envía datos; los pagos los procesa Mercado Pago.",
+pagina("privacidad", "Política de privacidad · Lokibera",
+       "Qué datos usa Lokibera: la app no tiene cuentas ni envía datos; los pagos los procesa Mercado Pago.",
        """    <section class="pagina">
       <div class="envoltura">
         <p class="etiqueta">Legal</p>
         <h1 data-partir>Política de privacidad</h1>
-        <p>Corta y clara: Dale Que Va está hecha para no saber nada de vos.</p>
+        <p>Corta y clara: Lokibera está hecha para no saber nada de vos.</p>
 
         <h2>La app</h2>
         <ul>
@@ -511,8 +511,8 @@ pagina("privacidad", "Política de privacidad · Dale Que Va",
     </section>""")
 
 # ---------------------------------------------------------------- Arrepentimiento
-pagina("arrepentimiento", "Botón de arrepentimiento · Dale Que Va",
-       "Arrepentite de tu compra en Dale Que Va dentro de los 10 días.",
+pagina("arrepentimiento", "Botón de arrepentimiento · Lokibera",
+       "Arrepentite de tu compra en Lokibera dentro de los 10 días.",
        """    <section class="pagina">
       <div class="envoltura">
         <p class="etiqueta">Defensa del consumidor</p>
@@ -534,7 +534,7 @@ pagina("arrepentimiento", "Botón de arrepentimiento · Dale Que Va",
     const CONTACTO = "";
     const boton = document.getElementById("pedir");
     if (CONTACTO) {
-      boton.href = "mailto:" + CONTACTO + "?subject=" + encodeURIComponent("Arrepentimiento de compra · Dale Que Va") +
+      boton.href = "mailto:" + CONTACTO + "?subject=" + encodeURIComponent("Arrepentimiento de compra · Lokibera") +
         "&body=" + encodeURIComponent("Número de operación de Mercado Pago:\\nCorreo con el que pagué:\\n");
     } else {
       boton.classList.add("oculto");

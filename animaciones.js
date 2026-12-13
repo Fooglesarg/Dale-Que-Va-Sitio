@@ -1,4 +1,4 @@
-// Dale Que Va · animaciones del sitio (cada parte se activa solo si la página tiene lo necesario)
+// Lokibera · animaciones del sitio (cada parte se activa solo si la página tiene lo necesario)
 const reducido = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ------------------------------------------------ Partir textos en letras */

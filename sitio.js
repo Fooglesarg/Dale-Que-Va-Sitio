@@ -1,4 +1,4 @@
-// Configuración del sitio de Dale Que Va.
+// Configuración del sitio de Lokibera.
 // SERVICIO: dirección del servicio de pagos (Cloudflare Worker). Vacío = la venta todavía no está habilitada.
 // Modo prueba escondido: entrar con ?prueba=1 activa la venta solo en ese navegador (?prueba=0 la apaga).
 // Sirve para probar con las credenciales de prueba de Mercado Pago sin abrir la venta al público.
@@ -19,7 +19,7 @@ if (modoPrueba) {
   aviso.textContent = "Modo prueba · pagos ficticios · tocá para salir";
   document.body.append(aviso);
 }
-const APK = "https://github.com/Fooglesarg/Dale-Que-Va-Sitio/releases/latest/download/DaleQueVa.apk";
+const APK = "https://github.com/Fooglesarg/Dale-Que-Va-Sitio/releases/latest/download/Lokibera.apk";
 
 const pesos = (n) => new Intl.NumberFormat("es-AR", { style: "currency", currency: "ARS", maximumFractionDigits: 0 }).format(n);
 
