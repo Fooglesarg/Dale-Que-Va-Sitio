@@ -2,89 +2,16 @@
 <html lang="es-AR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Botón de arrepentimiento · Lokibera</title>
-  <meta name="description" content="Arrepentite de tu compra en Lokibera dentro de los 10 días.">
-  <meta name="theme-color" content="#07060d">
-  <meta name="rating" content="adult">
-  <link rel="canonical" href="https://dalequeva.byfoogles.app/arrepentimiento/">
-  <link rel="icon" href="/img/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Botón de arrepentimiento · Lokibera">
-  <meta property="og:description" content="Arrepentite de tu compra en Lokibera dentro de los 10 días.">
-  <meta property="og:url" content="https://dalequeva.byfoogles.app/arrepentimiento/">
-  <meta property="og:image" content="https://dalequeva.byfoogles.app/img/compartir.jpg">
-  <meta property="og:locale" content="es_AR">
-  <link rel="preload" href="/fuentes/unbounded.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fuentes/anton.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/estilos.css?v=9b148aab">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lokibera</title>
+  <link rel="canonical" href="https://lokibera.byfoogles.app/arrepentimiento/">
+  <link rel="icon" href="/img/favicon.png">
+  <meta property="og:title" content="Lokibera · Juegos de previa para el celu">
+  <meta property="og:url" content="https://lokibera.byfoogles.app/arrepentimiento/">
+  <meta property="og:image" content="https://lokibera.byfoogles.app/img/compartir.jpg">
+  <script>location.replace("https://lokibera.byfoogles.app" + location.pathname + location.search + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://lokibera.byfoogles.app/arrepentimiento/"></noscript>
+  <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#07060d;color:#f4f1ff;font:18px system-ui,sans-serif;text-align:center}a{color:#22e5ff}</style>
 </head>
-<body class="cargando">
-  <div class="cursor" aria-hidden="true"></div>
-  <header class="barra">
-    <div class="barra-izq">
-      <a class="volver" href="https://byfoogles.app" aria-label="Volver a ByFoogles">
-        <span class="volver-flecha" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span class="volver-texto">ByFoogles</span>
-      </a>
-      <a class="marca" href="/"><img src="/img/dalequeva.webp" alt="" width="32" height="32">Lokibera</a>
-    </div>
-    <nav>
-      <a href="/#juegos"><i></i>Juegos</a>
-      <a href="/#hot">Hot</a>
-      <a href="/#instalar">Instalar</a>
-    </nav>
-    <div class="barra-der">
-      <span class="reloj">Hora de previa <span id="hora">--:--</span></span>
-      <a class="boton chico" data-apk href="#">Descargar</a>
-    </div>
-  </header>
-  <main>
-    <section class="pagina">
-      <div class="envoltura">
-        <p class="etiqueta">Defensa del consumidor</p>
-        <h1 data-partir>Botón de arrepentimiento</h1>
-        <p>Si compraste Amiguitas o el pack completo, podés arrepentirte dentro de los <b>10 días corridos</b> desde el pago, sin dar explicaciones y sin costo. Te devolvemos el dinero por el mismo medio de pago.</p>
-
-        <div class="tarjeta">
-          <h2 style="margin-top:0">Cómo pedirlo</h2>
-          <p id="contacto-texto">Escribinos con tu <b>número de operación de Mercado Pago</b> y el correo con el que pagaste. Te respondemos con un código de seguimiento del pedido dentro de las 24 horas.</p>
-          <div class="fila-botones">
-            <a class="boton hot" id="pedir" href="#">Pedir el arrepentimiento</a>
-          </div>
-        </div>
-        <p style="margin-top:20px">Este botón cumple con la Resolución 424/2020 de la Secretaría de Comercio Interior y el artículo 34 de la Ley 24.240 de Defensa del Consumidor.</p>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="pie-gigante" aria-hidden="true">LOKIBERA</div>
-    <div class="pie-fila">
-      <div>
-        <p><span class="chip18">+18</span>&nbsp; Solo para mayores de 18. Tomá con responsabilidad: nadie está obligado a tomar ni a cumplir una consigna.</p>
-        <p style="margin-top:8px">© <span data-anio></span> Lokibera · una app de <a href="https://byfoogles.app">ByFoogles</a></p>
-      </div>
-      <nav>
-        <a href="/terminos/">Términos y avisos</a>
-        <a href="/privacidad/">Privacidad</a>
-        <a href="/comprar/">Comprar</a>
-        <a class="arrepentimiento" href="/arrepentimiento/">Botón de arrepentimiento</a>
-      </nav>
-    </div>
-  </footer>
-  <script src="/sitio.js?v=bb3dfbea"></script>
-  <script src="/animaciones.js?v=df96ae4e"></script>
-  <script>
-    // Correo para los pedidos de arrepentimiento (completar antes de habilitar la venta).
-    const CONTACTO = "";
-    const boton = document.getElementById("pedir");
-    if (CONTACTO) {
-      boton.href = "mailto:" + CONTACTO + "?subject=" + encodeURIComponent("Arrepentimiento de compra · Lokibera") +
-        "&body=" + encodeURIComponent("Número de operación de Mercado Pago:\nCorreo con el que pagué:\n");
-    } else {
-      boton.classList.add("oculto");
-    }
-  </script>
-</body>
+<body><p>Lokibera se mudó a <a href="https://lokibera.byfoogles.app/arrepentimiento/">lokibera.byfoogles.app</a></p></body>
 </html>

@@ -2,107 +2,16 @@
 <html lang="es-AR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Tu código · Lokibera</title>
-  <meta name="description" content="Tu código para desbloquear tu compra en Lokibera.">
-  <meta name="theme-color" content="#07060d">
-  <meta name="rating" content="adult">
-  <link rel="canonical" href="https://dalequeva.byfoogles.app/gracias/">
-  <link rel="icon" href="/img/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Tu código · Lokibera">
-  <meta property="og:description" content="Tu código para desbloquear tu compra en Lokibera.">
-  <meta property="og:url" content="https://dalequeva.byfoogles.app/gracias/">
-  <meta property="og:image" content="https://dalequeva.byfoogles.app/img/compartir.jpg">
-  <meta property="og:locale" content="es_AR">
-  <link rel="preload" href="/fuentes/unbounded.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fuentes/anton.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/estilos.css?v=9b148aab">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lokibera</title>
+  <link rel="canonical" href="https://lokibera.byfoogles.app/gracias/">
+  <link rel="icon" href="/img/favicon.png">
+  <meta property="og:title" content="Lokibera · Juegos de previa para el celu">
+  <meta property="og:url" content="https://lokibera.byfoogles.app/gracias/">
+  <meta property="og:image" content="https://lokibera.byfoogles.app/img/compartir.jpg">
+  <script>location.replace("https://lokibera.byfoogles.app" + location.pathname + location.search + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://lokibera.byfoogles.app/gracias/"></noscript>
+  <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#07060d;color:#f4f1ff;font:18px system-ui,sans-serif;text-align:center}a{color:#22e5ff}</style>
 </head>
-<body class="cargando">
-  <div class="cursor" aria-hidden="true"></div>
-  <header class="barra">
-    <div class="barra-izq">
-      <a class="volver" href="https://byfoogles.app" aria-label="Volver a ByFoogles">
-        <span class="volver-flecha" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span class="volver-texto">ByFoogles</span>
-      </a>
-      <a class="marca" href="/"><img src="/img/dalequeva.webp" alt="" width="32" height="32">Lokibera</a>
-    </div>
-    <nav>
-      <a href="/#juegos"><i></i>Juegos</a>
-      <a href="/#hot">Hot</a>
-      <a href="/#instalar">Instalar</a>
-    </nav>
-    <div class="barra-der">
-      <span class="reloj">Hora de previa <span id="hora">--:--</span></span>
-      <a class="boton chico" data-apk href="#">Descargar</a>
-    </div>
-  </header>
-  <main>
-    <section class="pagina">
-      <div class="envoltura">
-        <p class="etiqueta">Tu compra</p>
-        <h1 id="titulo">Buscando tu pago…</h1>
-        <div class="tarjeta hot oculto" id="listo">
-          <p>¡Gracias por la compra! Este es tu código. Guardalo: te sirve si reinstalás la app.</p>
-          <div class="codigo" id="codigo"></div>
-          <div class="fila-botones">
-            <a class="boton hot" id="activar" href="#">Activar en la app</a>
-            <button class="boton contorno hot" id="copiar">Copiar código</button>
-          </div>
-          <p style="margin-top:16px">«Activar en la app» funciona desde el celu donde tenés Lokibera instalada. Si no, copiá el código y pegalo en la app: <b>Ajustes → Ingresar código</b>.</p>
-        </div>
-        <p class="mensaje error oculto" id="error"></p>
-        <p style="margin-top:24px"><a href="/comprar/">Volver a Comprar</a></p>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="pie-gigante" aria-hidden="true">LOKIBERA</div>
-    <div class="pie-fila">
-      <div>
-        <p><span class="chip18">+18</span>&nbsp; Solo para mayores de 18. Tomá con responsabilidad: nadie está obligado a tomar ni a cumplir una consigna.</p>
-        <p style="margin-top:8px">© <span data-anio></span> Lokibera · una app de <a href="https://byfoogles.app">ByFoogles</a></p>
-      </div>
-      <nav>
-        <a href="/terminos/">Términos y avisos</a>
-        <a href="/privacidad/">Privacidad</a>
-        <a href="/comprar/">Comprar</a>
-        <a class="arrepentimiento" href="/arrepentimiento/">Botón de arrepentimiento</a>
-      </nav>
-    </div>
-  </footer>
-  <script src="/sitio.js?v=bb3dfbea"></script>
-  <script src="/animaciones.js?v=df96ae4e"></script>
-  <script>
-    const parametros = new URLSearchParams(location.search);
-    const pago = parametros.get("order_id") || parametros.get("payment_id") || parametros.get("collection_id");
-    const titulo = document.getElementById("titulo");
-    const error = (texto, tituloTexto = "No pudimos darte el código") => {
-      titulo.textContent = tituloTexto;
-      const e = document.getElementById("error"); e.textContent = texto; e.classList.remove("oculto");
-    };
-    (async () => {
-      if (!pago || pago === "null") return error("No llegó el número de operación. Si pagaste, buscalo en el comprobante de Mercado Pago y usalo en «Ya pagué».");
-      if (!SERVICIO) return error("La compra todavía no está habilitada.");
-      try {
-        const r = await pedir("/codigo?pago=" + encodeURIComponent(pago));
-        if (r.pendiente) return error(r.error, "Tu pago está pendiente");
-        if (!r.codigo) return error(r.error || "Probá de nuevo en un rato.");
-        titulo.textContent = r.producto === "amiguitas" ? "¡Amiguitas desbloqueado!" : "¡Pack completo desbloqueado!";
-        document.getElementById("codigo").textContent = r.codigo;
-        document.getElementById("activar").href = "dalequeva://activar?c=" + encodeURIComponent(r.codigo);
-        document.getElementById("copiar").onclick = async (ev) => {
-          await navigator.clipboard.writeText(r.codigo);
-          ev.target.textContent = "¡Copiado!";
-        };
-        document.getElementById("listo").classList.remove("oculto");
-      } catch {
-        error("No pudimos conectar. Revisá tu internet y recargá la página.");
-      }
-    })();
-  </script>
-</body>
+<body><p>Lokibera se mudó a <a href="https://lokibera.byfoogles.app/gracias/">lokibera.byfoogles.app</a></p></body>
 </html>
